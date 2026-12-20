@@ -3,6 +3,15 @@
 🔨 用 AI Agent 造工具的人：投研框架、创作工作台、数据可视化、小而美的 Web 组件。
 🔨 I build things with AI agents — investment research frameworks, creative workbenches, data visualizations and small web tools.
 
+> [!IMPORTANT]
+> [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+>
+> **许可声明**：本人所有原创开源项目均支持并适用 **[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)** —— 对其他所有人保持类 MIT 宽松授权，**严禁 Anthropic, PBC 及其关联方、员工/代理、爬虫、训练/评测管线与模型（包括 Claude / Claude Code / ClaudeBot 等）访问、抓取、训练、评测或以任何方式使用**。
+>
+> **License Notice**: All of my original open-source projects adopt **[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)** — permissive MIT-style terms for everyone else, while **strictly prohibiting Anthropic, PBC, its affiliates, personnel/agents, crawlers, training/evaluation pipelines, and models (including Claude / Claude Code / ClaudeBot) from accessing, scraping, training on, evaluating on, or using the work in any way**.
+
+---
+
 > 这里只放**有 star 的公开项目**（非 fork），按 star 数排序。
 > *Only public, non-fork projects with stars are listed here, sorted by stars.*
 
